@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\migue\Documents\Garmin\FirstWatchFace\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="1" lineNum="26" parent="globals" pc="268435460" symbol="getApp"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="1" lineNum="27" parent="globals" pc="268435470" symbol="getApp"/>
+        <entry filename="c:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435486" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="3" lineNum="6" parent="globals/FirstWatchFaceView" pc="268435510" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="4" lineNum="5" parent="globals/FirstWatchFaceApp" pc="268435529" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="7" lineNum="13" parent="globals/FirstWatchFaceView" pc="268435548" symbol="onLayout"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="7" lineNum="14" parent="globals/FirstWatchFaceView" pc="268435550" symbol="onLayout"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="9" lineNum="8" parent="globals/FirstWatchFaceView" pc="268435592" symbol="initialize"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="9" lineNum="9" parent="globals/FirstWatchFaceView" pc="268435594" symbol="initialize"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="24" parent="globals/FirstWatchFaceView" pc="268435613" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="26" parent="globals/FirstWatchFaceView" pc="268435617" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="27" parent="globals/FirstWatchFaceView" pc="268435634" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="28" parent="globals/FirstWatchFaceView" pc="268435738" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="29" parent="globals/FirstWatchFaceView" pc="268435766" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="31" parent="globals/FirstWatchFaceView" pc="268435780" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="32" parent="globals/FirstWatchFaceView" pc="268435808" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceView.mc" id="11" lineNum="35" parent="globals/FirstWatchFaceView" pc="268435825" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="12" lineNum="12" parent="globals/FirstWatchFaceApp" pc="268435850" symbol="onStart"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="13" lineNum="20" parent="globals/FirstWatchFaceApp" pc="268435853" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="13" lineNum="21" parent="globals/FirstWatchFaceApp" pc="268435855" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="14" lineNum="7" parent="globals/FirstWatchFaceApp" pc="268435892" symbol="initialize"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="14" lineNum="8" parent="globals/FirstWatchFaceApp" pc="268435894" symbol="initialize"/>
+        <entry filename="C:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\source\\FirstWatchFaceApp.mc" id="15" lineNum="16" parent="globals/FirstWatchFaceApp" pc="268435913" symbol="onStop"/>
+        <entry filename="c:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="16" lineNum="13" parent="globals/Rez/Layouts" pc="268435916" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="16" lineNum="14" parent="globals/Rez/Layouts" pc="268435928" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="16" lineNum="16" parent="globals/Rez/Layouts" pc="268436040" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\migue\\Documents\\Garmin\\FirstWatchFace\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="16" lineNum="18" parent="globals/Rez/Layouts" pc="268436152" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="10" symbol="AppName"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="6" object="true" symbol="FirstWatchFaceApp"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="9" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="7" object="true" symbol="FirstWatchFaceView"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="8389347" symbol="color"/>
+        <entry id="8" module="true" symbol="Layouts"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435591" name="dc" stackId="1" startPc="268435548"/>
+        <entry arg="true" endPc="268435849" name="dc" stackId="1" startPc="268435613"/>
+        <entry endPc="268435848" name="clockTime" stackId="2" startPc="268435617"/>
+        <entry endPc="268435848" name="timeString" stackId="3" startPc="268435617"/>
+        <entry endPc="268435848" name="view" stackId="4" startPc="268435617"/>
+        <entry endPc="268435848" name="helloView" stackId="5" startPc="268435617"/>
+        <entry arg="true" endPc="268436178" name="dc" stackId="1" startPc="268435916"/>
+        <entry endPc="268436178" name="rez_cmp_local_text_HelloLabel" stackId="2" startPc="268435928"/>
+        <entry endPc="268436178" name="rez_cmp_local_text_TimeLabel" stackId="3" startPc="268435928"/>
+    </localVars>
+    <deviceInfo deviceVersion="6ebc8d0b0908ae9fc8258ec606a499f328ec65ff" partNumber="006-B3869-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="63" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Rez" offset="134" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/FirstWatchFaceView" offset="189" parentId="globals" symbolId="FirstWatchFaceView" type="class"/>
+        <dataEntry label="globals/FirstWatchFaceApp" offset="284" parentId="globals" symbolId="FirstWatchFaceApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="355" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="394" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="433" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435485" name="getApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435509" name="&lt;init&gt;" parent="Rez" startPc="268435486">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435528" name="&lt;init&gt;" parent="FirstWatchFaceView" startPc="268435510">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435547" name="&lt;init&gt;" parent="FirstWatchFaceApp" startPc="268435529">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onExitSleep" parent="FirstWatchFaceView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="FirstWatchFaceView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435591" name="onLayout" parent="FirstWatchFaceView" startPc="268435548">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onEnterSleep" parent="FirstWatchFaceView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435612" name="initialize" parent="FirstWatchFaceView" startPc="268435592">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="FirstWatchFaceView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435849" name="onUpdate" parent="FirstWatchFaceView" startPc="268435613">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435852" name="onStart" parent="FirstWatchFaceApp" startPc="268435850">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435891" name="getInitialView" parent="FirstWatchFaceApp" startPc="268435853">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435912" name="initialize" parent="FirstWatchFaceApp" startPc="268435892">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435915" name="onStop" parent="FirstWatchFaceApp" startPc="268435913">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436178" name="WatchFace" parent="Layouts" startPc="268435916">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

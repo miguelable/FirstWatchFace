@@ -1,0 +1,169 @@
+[ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 6; @symbol_classdef = [FirstWatchFaceView,6,6,24]; @symbol_extends<0> = [WatchUi,6,33,40]; @symbol_extends<1> = [WatchFace,6,41,50]; ]
+class FirstWatchFaceView extends WatchUi.WatchFace {
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    function initialize() as Void {
+C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_8_26_10_4_start:
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 9 8 ]
+        symbol [ WatchFace %tmp.2 9 8 17 ];
+        %tmp.2 = getv ? :WatchFace;
+        symbol [ initialize %tmp.3 9 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_8_26_10_4_stop:
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 13; @symbol_functiondef = [onLayout,13,13,21]; @symbol_param<0> = [dc,13,22,24]; @symbol_param<0>_type<0> = [Dc,13,28,30]; ]
+    function onLayout(dc as Dc) as Void {
+C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_13_40_15_4_start:
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 14 8 ]
+        %tmp.1 = self;
+        symbol [ setLayout %tmp.2 14 8 17 ];
+        %tmp.2 = getv function %tmp.1 :setLayout;
+        symbol [ Rez %tmp.4 14 18 21 ];
+        %tmp.4 = getv ? :Rez;
+        symbol [ Layouts %tmp.5 14 22 29 ];
+        %tmp.5 = getv %tmp.4 :Layouts;
+        symbol [ WatchFace %tmp.6 14 30 39 ];
+        %tmp.6 = getv function %tmp.5 :WatchFace;
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 14 40 42 ];
+        %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
+        invoke %tmp.1 %tmp.2(%tmp.8);
+C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_13_40_15_4_stop:
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 20; @symbol_functiondef = [onShow,20,13,19]; ]
+    function onShow() as Void {
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 24; @symbol_functiondef = [onUpdate,24,13,21]; @symbol_param<0> = [dc,24,22,24]; @symbol_param<0>_type<0> = [Dc,24,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_start:
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 26 8 ]
+        [ "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_start" "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_stop" ]
+        %clockTime.1 = local;
+        symbol [ clockTime %clockTime.1 26 12 21 ];
+        symbol [ System %tmp.1 26 24 30 ];
+        %tmp.1 = getm $.Toybox.System;
+        symbol [ getClockTime %tmp.2 26 31 43 ];
+        %tmp.2 = getv function %tmp.1 :getClockTime;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %clockTime.1 %tmp.3;
+        symbol [ clockTime %clockTime.1 26 12 21 ];
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 27 8 ]
+        [ "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_start" "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_stop" ]
+        %timeString.2 = local;
+        symbol [ timeString %timeString.2 27 12 22 ];
+        symbol [ Lang %tmp.4 27 25 29 ];
+        %tmp.4 = getm $.Toybox.Lang;
+        symbol [ format %tmp.5 27 30 36 ];
+        %tmp.5 = getv function %tmp.4 :format;
+        %tmp.6 = "$1$:$2$:$3$";
+        %tmp.7 = newa 3;
+        %tmp.8 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.8 27 53 62 ];
+        symbol [ hour %tmp.9 27 63 67 ];
+        %tmp.9 = getv %tmp.8 :hour;
+        %tmp.10 = dup %tmp.7;
+        %tmp.11 = aputv %tmp.10 0 %tmp.9;
+        %tmp.12 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.12 27 69 78 ];
+        symbol [ min %tmp.13 27 79 82 ];
+        %tmp.13 = getv %tmp.12 :min;
+        symbol [ format %tmp.14 27 83 89 ];
+        %tmp.14 = getv function %tmp.13 :format;
+        %tmp.15 = "%02d";
+        %tmp.16 = invoke %tmp.13 %tmp.14(%tmp.15);
+        %tmp.17 = dup %tmp.11;
+        %tmp.18 = aputv %tmp.17 1 %tmp.16;
+        %tmp.19 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.19 27 99 108 ];
+        symbol [ sec %tmp.20 27 109 112 ];
+        %tmp.20 = getv %tmp.19 :sec;
+        symbol [ format %tmp.21 27 113 119 ];
+        %tmp.21 = getv function %tmp.20 :format;
+        %tmp.22 = "%02d";
+        %tmp.23 = invoke %tmp.20 %tmp.21(%tmp.22);
+        %tmp.24 = dup %tmp.18;
+        %tmp.25 = aputv %tmp.24 2 %tmp.23;
+        %tmp.26 = invoke %tmp.4 %tmp.5(%tmp.6, %tmp.25);
+        lputv %timeString.2 %tmp.26;
+        symbol [ timeString %timeString.2 27 12 22 ];
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 28 8 ]
+        [ "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_start" "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_stop" ]
+        %view.3 = local;
+        symbol [ view %view.3 28 12 16 ];
+        symbol [ View %tmp.28 28 19 23 ];
+        %tmp.28 = getv ? :View;
+        symbol [ findDrawableById %tmp.29 28 24 40 ];
+        %tmp.29 = getv function %tmp.28 :findDrawableById;
+        %tmp.30 = "TimeLabel";
+        %tmp.31 = invoke %tmp.28 %tmp.29(%tmp.30);
+        %tmp.32 = as %tmp.31 Text;
+        symbol [ Text %tmp.32 28 57 61 ];
+        lputv %view.3 %tmp.32;
+        symbol [ view %view.3 28 12 16 ];
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 29 8 ]
+        %tmp.33 = lgetv %view.3;
+        symbol [ view %tmp.33 29 8 12 ];
+        symbol [ setText %tmp.34 29 13 20 ];
+        %tmp.34 = getv function %tmp.33 :setText;
+        %tmp.35 = lgetv %timeString.2;
+        symbol [ timeString %tmp.35 29 21 31 ];
+        invoke %tmp.33 %tmp.34(%tmp.35);
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 31 8 ]
+        [ "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_start" "C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_stop" ]
+        %helloView.4 = local;
+        symbol [ helloView %helloView.4 31 12 21 ];
+        symbol [ View %tmp.37 31 24 28 ];
+        %tmp.37 = getv ? :View;
+        symbol [ findDrawableById %tmp.38 31 29 45 ];
+        %tmp.38 = getv function %tmp.37 :findDrawableById;
+        %tmp.39 = "HelloLabel";
+        %tmp.40 = invoke %tmp.37 %tmp.38(%tmp.39);
+        %tmp.41 = as %tmp.40 Text;
+        symbol [ Text %tmp.41 31 63 67 ];
+        lputv %helloView.4 %tmp.41;
+        symbol [ helloView %helloView.4 31 12 21 ];
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 32 8 ]
+        %tmp.42 = lgetv %helloView.4;
+        symbol [ helloView %tmp.42 32 8 17 ];
+        symbol [ setText %tmp.43 32 18 25 ];
+        %tmp.43 = getv function %tmp.42 :setText;
+        %tmp.44 = "Hello, Xabi!";
+        invoke %tmp.42 %tmp.43(%tmp.44);
+[ "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc" 35 8 ]
+        symbol [ View %tmp.46 35 8 12 ];
+        %tmp.46 = getv ? :View;
+        symbol [ onUpdate %tmp.47 35 13 21 ];
+        %tmp.47 = getv function %tmp.46 :onUpdate;
+        %tmp.48 = lgetv %dc;
+        symbol [ dc %tmp.48 35 22 24 ];
+        invoke %tmp.46 %tmp.47(%tmp.48);
+C__Users_migue_Documents_Garmin_FirstWatchFace_source_FirstWatchFaceView_mc_24_40_36_4_stop:
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 41; @symbol_functiondef = [onHide,41,13,19]; ]
+    function onHide() as Void {
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 45; @symbol_functiondef = [onExitSleep,45,13,24]; ]
+    function onExitSleep() as Void {
+    }
+    [ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 49; @symbol_functiondef = [onEnterSleep,49,13,25]; ]
+    function onEnterSleep() as Void {
+    }
+}
+[ @file = "C:\Users\migue\Documents\Garmin\FirstWatchFace\source\FirstWatchFaceView.mc"; @line = 1; ]
+<init> {
+}
